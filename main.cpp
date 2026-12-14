@@ -1,5 +1,3 @@
-// gałąź 01 ( == dodawanie) <- master 
-
 #include <iostream>
 
 int dodaj(int a, int b) {
